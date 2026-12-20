@@ -1,0 +1,6 @@
+{
+  "name": "CyberGuard Multi-Agent SOC & AIOps",
+  "description": "Simulasi operasional TI dan pusat operasi keamanan siber otomatis berbasis 4 Agen AI terkoordinasi dengan Gemini API untuk deteksi ancaman, analisis forensik, mitigasi, dan laporan audit insiden.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
